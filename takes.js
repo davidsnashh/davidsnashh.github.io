@@ -2,7 +2,8 @@
 const heat=$('#heat'), pic=$('#soc-i'), items=$$('#tks li');
 function setHeat(){
  const h=+heat.value;
- pic.style.transform=`scale(${1+(h-1)*.08})`;
+ const t=(h-1)/9;
+ pic.style.filter=`grayscale(${1-t}) saturate(${1+t*.35}) brightness(${1+t*.15})`;
  items.forEach((li,k)=>{
   const n=k+1, lock=n>h;
   li.classList.toggle('lock',lock);
