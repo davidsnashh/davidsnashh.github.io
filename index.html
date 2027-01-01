@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>David Nash</title>
+<meta name="description" content="David Nash studies math, physics and CS at Boston University and builds trading and data tools.">
+<link rel="canonical" href="https://davidsnash.com/">
+<meta property="og:title" content="David Nash">
+<meta property="og:description" content="David Nash studies math, physics and CS at Boston University and builds trading and data tools.">
+<meta property="og:url" content="https://davidsnash.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23181816'/><path d='M9 23V9h3l8 10V9h3v14h-3L12 13v10z' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="hd"><a href="./">david nash</a><nav><a href="work">work</a><button type="button" data-resume>resume</button></nav></header>
+<main class="home">
+<h1 class="h1">most prices are slightly <span class="off">wrong.</span></h1>
+<div class="mid">
+ <div class="stage" id="stage">
+  <img class="thk" src="img/thinker.webp" alt="Rodin’s bronze The Thinker" width="401" height="620">
+  <button class="orb" type="button" data-p="freeswim">freeswim.rs</button>
+  <button class="orb" type="button" data-p="obsidia">obsidia.py</button>
+  <button class="orb" type="button" data-p="hurst">hurst.py</button>
+  <button class="orb" type="button" data-p="radiantware">radiantware.py</button>
+  <button class="orb" type="button" data-p="twelve">12-6.pt</button>
+ </div>
+ <div class="who">
+  <h2>i’m David, an aspiring quant.</h2>
+  <p>math, physics and CS at Boston University</p>
+ </div>
+</div>
+<section class="side cup">
+ <a class="door" href="play"><img src="img/skyphos.webp" alt="Greek cup, about 500 BC, painted with two men wrestling" width="600" height="346"><span class="ul">play a quick betting game</span></a>
+ <div class="note">
+  <p>i got into markets because of the UFC. small, illiquid sportsbooks would price the same fight differently, and sometimes the gap was big enough that i could bet on both fighters and come out ahead no matter who won.</p>
+  <blockquote>“The art of life is more like the wrestler’s art than the dancer’s, in respect of this, that it should stand ready and firm to meet onsets which are sudden and unexpected.”</blockquote>
+  <p class="cap">Marcus Aurelius, Meditations 7.61</p>
+ </div>
+</section>
+<div class="info">
+ <dl class="facts">
+  <div><dt>now</dt><dd>software &amp; data engineer on a psychiatric research team at Boston Medical Center. looking for a summer 2027 internship.</dd></div>
+  <div><dt>into</dt><dd>market microstructure, healthtech, prediction markets, game theory, options and volatility.</dd></div>
+  <div><dt>also into</dt><dd>MMA, lifting, nature, hiking, cooking, biohacking, crypto, marketing.</dd></div>
+ </dl>
+ <section>
+  <h2 class="lb">projects</h2>
+  <details class="rw" name="row" data-row="freeswim">
+   <summary><a class="ul" href="https://github.com/davidsnashh/Freeswim" target="_blank" rel="noopener">freeswim</a><span>one engine for any trading script</span><a href="https://github.com/davidsnashh/Freeswim" target="_blank" rel="noopener" tabindex="-1">building</a></summary>
+   <div>a Rust engine built to run any broker’s scripting language and regular programming languages too. thinkScript is first: it parses 98.1% of 318 real scripts and runs 46.5% of them so far, in the browser, Python or the command line.</div>
+  </details>
+  <details class="rw" name="row" data-row="obsidia">
+   <summary><a class="ul" href="https://obsidia.pro/" target="_blank" rel="noopener">obsidia</a><span>options pricing and risk</span><a href="https://obsidia.pro/" target="_blank" rel="noopener" tabindex="-1">live</a></summary>
+   <div>Black-Scholes pricing, first- and second-order greeks, an implied-vol solver, a 3D vol surface and Monte Carlo VaR. Next.js on top of FastAPI and SciPy.</div>
+  </details>
+  <details class="rw" name="row" data-row="hurst">
+   <summary><a class="ul" href="https://github.com/davidsnashh/hurst-exponent-signal" target="_blank" rel="noopener">random walk test</a><span>are prices random?</span><a href="https://github.com/davidsnashh/hurst-exponent-signal" target="_blank" rel="noopener" tabindex="-1">open source</a></summary>
+   <div>estimates Hurst exponents on real stocks, with error bars, and sorts each one into random walk, mean-reverting or trending.<br><a class="ul" href="https://davidsnashh-hurst-exponent-signal-app-e7y55b.streamlit.app/" target="_blank" rel="noopener">try the app</a></div>
+  </details>
+  <details class="rw" name="row" data-row="radiantware">
+   <summary><a class="ul" href="https://github.com/davidsnashh/Radiantware" target="_blank" rel="noopener">radiantware</a><span>VALORANT stats for AI</span><a href="https://github.com/davidsnashh/Radiantware" target="_blank" rel="noopener" tabindex="-1">open source</a></summary>
+   <div>an MCP server with 18 tools that gives an AI structured VALORANT stats, down to single rounds.</div>
+  </details>
+  <details class="rw" name="row" data-row="twelve">
+   <summary><a class="ul" href="https://12to6.io/" target="_blank" rel="noopener">12-6</a><span>AI fight choreography</span><a href="https://12to6.io/" target="_blank" rel="noopener" tabindex="-1">training</a></summary>
+   <div>about 156M parameters. it turns written fight notation into two synced skeletons, one leading and one reacting.</div>
+  </details>
+ </section>
+</div>
+<section class="side soc">
+ <a class="door" href="takes"><img src="img/socrates.webp" alt="The Death of Socrates by Jacques-Louis David" width="1283" height="843"><span class="ul">read my hot takes</span></a>
+ <p class="cap">The Death of Socrates, Jacques-Louis David, 1787. Athens told him to give up his beliefs or drink hemlock. he’s reaching for the cup.</p>
+</section>
+</main>
+<footer class="ft">
+ <p><a class="ul" href="https://github.com/davidsnashh" target="_blank" rel="noopener">github</a><a class="ul" href="https://www.linkedin.com/in/david-solomon-nash" target="_blank" rel="noopener">linkedin</a><a class="ul" href="https://x.com/highvolnash" target="_blank" rel="noopener">x</a></p>
+ <p><a class="ul" id="em" data-u="davidnash240" data-h="gmail.com"></a></p>
+</footer>
+</div>
+<dialog class="cv" id="resume" aria-labelledby="cv-t">
+ <header><h2 id="cv-t">resume</h2><button type="button" data-close>close</button></header>
+ <div>resume pdf goes here</div>
+</dialog>
+<script src="site.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

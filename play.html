@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beat the books – David Nash</title>
+<meta name="description" content="A quick game about finding mispriced fights.">
+<link rel="canonical" href="https://davidsnash.com/play">
+<meta property="og:title" content="Beat the books – David Nash">
+<meta property="og:description" content="A quick game about finding mispriced fights.">
+<meta property="og:url" content="https://davidsnash.com/play">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23181816'/><path d='M9 23V9h3l8 10V9h3v14h-3L12 13v10z' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="hd"><a href="./">david nash</a><nav><a href="work">work</a><button type="button" data-resume>resume</button></nav></header>
+<main class="play">
+<h1 class="title">beat the books</h1>
+<div class="two">
+ <figure class="pic"><img src="img/card-players.webp" alt="Three men playing cards while a fourth watches" width="998" height="794"><figcaption class="cap">The Card Players, Paul Cézanne, 1890–92</figcaption></figure>
+ <section class="game">
+  <p class="gl">five sportsbooks, one fight, live odds. slow books lag when the line moves. when the plus on one fighter is bigger than the minus on the other, like +150 and -140, bet both sides and you make money no matter who wins.</p>
+  <p class="gtop"><span id="g-rd"></span><span id="g-clk"></span><span id="g-bank"></span></p>
+  <table class="odds">
+   <thead><tr><th scope="col">book</th><th scope="col">max bet</th><th scope="col">red</th><th scope="col">blue</th></tr></thead>
+   <tbody id="g-rows"></tbody>
+  </table>
+  <div class="slip">
+   <div class="pos"><p>if red wins <b id="g-r"></b></p><p>if blue wins <b id="g-b"></b></p></div>
+   <div id="g-slip" hidden>
+    <p id="g-sel"></p>
+    <div class="stake"><label for="g-stake">stake $</label><input id="g-stake" type="text" inputmode="numeric" autocomplete="off"><button class="bt q" type="button" id="g-bal">balance</button><button class="bt q" type="button" id="g-max">max</button></div>
+   </div>
+   <div class="gact"><button class="bt" type="button" id="g-go">start</button><button class="bt" type="button" id="g-place" hidden>place bet</button><button class="bt q" type="button" id="g-skip" hidden>skip to the result</button></div>
+   <p class="gmsg" id="g-msg" aria-live="polite"></p>
+  </div>
+  <p class="cap">made-up books and fake money. every fight is generated fresh. <span id="g-seed"></span></p>
+ </section>
+</div>
+</main>
+<footer class="ft">
+ <p><a class="ul" href="https://github.com/davidsnashh" target="_blank" rel="noopener">github</a><a class="ul" href="https://www.linkedin.com/in/david-solomon-nash" target="_blank" rel="noopener">linkedin</a><a class="ul" href="https://x.com/highvolnash" target="_blank" rel="noopener">x</a></p>
+ <p><a class="ul" id="em" data-u="davidnash240" data-h="gmail.com"></a></p>
+</footer>
+</div>
+<dialog class="cv" id="resume" aria-labelledby="cv-t">
+ <header><h2 id="cv-t">resume</h2><button type="button" data-close>close</button></header>
+ <div>resume pdf goes here</div>
+</dialog>
+<script src="site.js"></script>
+<script src="play.js"></script>
+</body>
+</html>
